@@ -36,9 +36,13 @@ Register Number:
 
 Git operations were successfully performed.
 
-Save the file.
+\## Feature Update
 
-Return to the repository root:
+This content was added using a separate Git branch.
 
-cd ../..
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
+
+
 
